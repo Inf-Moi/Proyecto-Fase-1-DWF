@@ -3,8 +3,8 @@
 📌 Portada
 
 Nombre del proyecto: Sistema de Gestión Bancaria
-Curso: [Nombre del curso]
-Docente: [Nombre del docente]
+Curso: Desarrollo de Aplicaciones con Web Frameworks
+Docente: Henry Porfirio Avalos Cardoza
 Integrantes:
 
 Persona 1 – Documentación + Tecnologías
@@ -13,7 +13,7 @@ Persona 3 – Base de Datos Parte 2
 Persona 4 – Mockups (Figma)
 Persona 5 – Gestión + Soporte
 
-Fecha: [Fecha de entrega]
+Fecha: 11/01/2026
 
 📑 Índice
 Introducción
@@ -54,7 +54,7 @@ Registro de clientes
 Transacciones
 Solicitud de préstamos
 
-📎 Enlace a mockups: [Agregar link de Figma]
+📎 Enlace a mockups: Algun Enlace Metere Aqui Preferente mente de Figma 
 
 🗄️ Diagrama Relacional de Base de Datos
 📌 Entidades Principales
@@ -69,8 +69,6 @@ Cliente → Cuenta (1:N)
 Cuenta → Transacción (1:N)
 Cliente → Préstamo (1:N)
 Empleado → Sucursal (N:1)
-
-📎 Diagrama completo: [Agregar imagen o link]
 
 ⚙️ Tecnologías Implementadas
 🔹 JSF (JavaServer Faces)
@@ -100,7 +98,7 @@ Amplia adopción en entornos empresariales
 🧩 Gestión del Proyecto
 🔧 GitHub
 
-📎 Repositorio: [Agregar enlace]
+📎 Repositorio: 
 
 🌿 Estrategia de Ramas
 
@@ -115,7 +113,7 @@ feature/persona4-mockups
 feature/persona5-gestion
 📋 Trello
 
-📎 Tablero: [Agregar enlace]
+📎 Tablero: https://trello.com/invite/b/67da76155914cc95c82af58e/ATTI81504e516e268003a6407e963901db85624CE384/proyecto-fase-1-dwf
 
 Organización:
 Backlog
